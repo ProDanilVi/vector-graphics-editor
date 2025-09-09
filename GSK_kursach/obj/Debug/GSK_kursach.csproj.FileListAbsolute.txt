@@ -1,0 +1,43 @@
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\bin\Debug\GSK_kursach.exe.config
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\bin\Debug\GSK_kursach.exe
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\bin\Debug\GSK_kursach.pdb
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.csprojAssemblyReference.cache
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.Form1.resources
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.Properties.Resources.resources
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.csproj.GenerateResource.cache
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.csproj.CoreCompileInputs.cache
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.exe
+C:\Users\katya\source\repos\GSK_kursach\GSK_kursach\obj\Debug\GSK_kursach.pdb
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe.config
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\bin\Debug\GSK_kursach.pdb
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.AssemblyReference.cache
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.SuggestedBindingRedirects.cache
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.Form1.resources
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.Properties.Resources.resources
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.GenerateResource.cache
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.CoreCompileInputs.cache
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.exe
+C:\Users\Danil\Downloads\Telegram Desktop\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\ГСК_КР_Вар64_3-ИАИТ-4_Спиридонова\Программа\GSK_kursach\obj\Debug\GSK_kursach.pdb
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe.config
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.pdb
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.AssemblyReference.cache
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.SuggestedBindingRedirects.cache
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.Form1.resources
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.Properties.Resources.resources
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.GenerateResource.cache
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.CoreCompileInputs.cache
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.exe
+C:\Users\Danil\Desktop\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.pdb
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe.config
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.exe
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\bin\Debug\GSK_kursach.pdb
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.AssemblyReference.cache
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.SuggestedBindingRedirects.cache
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.Form1.resources
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.Properties.Resources.resources
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.GenerateResource.cache
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.csproj.CoreCompileInputs.cache
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.exe
+C:\Users\Danil\Desktop\Папка\3 курс\5 семестр\Графические системы компьютеров\Курсач\ГСК_КР_Вар64_3-ИАИТ-113_Витевский\Программа\GSK_kursach\obj\Debug\GSK_kursach.pdb
